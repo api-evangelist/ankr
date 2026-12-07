@@ -192,6 +192,18 @@ Postman and Open Collection request collections.
 - [Ankr RPC Service (Node API)](https://apis.io/collections/ankr/postman-ankr-rpc-service/)
 - [Ankr Liquid Staking API](https://apis.io/collections/ankr/postman-ankr-staking-api/)
 
+#### Overlays (7)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Ankr Metrics Api Phrasing Overlay](https://apis.io/overlays/ankr/ankr-metrics-api-phrasing-overlay/)
+- [Ankr Nft Api Phrasing Overlay](https://apis.io/overlays/ankr/ankr-nft-api-phrasing-overlay/)
+- [Ankr Query Api Phrasing Overlay](https://apis.io/overlays/ankr/ankr-query-api-phrasing-overlay/)
+- [Ankr Ratio Api Phrasing Overlay](https://apis.io/overlays/ankr/ankr-ratio-api-phrasing-overlay/)
+- [Ankr Tasks Api Phrasing Overlay](https://apis.io/overlays/ankr/ankr-tasks-api-phrasing-overlay/)
+- [Ankr Token Api Phrasing Overlay](https://apis.io/overlays/ankr/ankr-token-api-phrasing-overlay/)
+- [Ankr Validators Api Phrasing Overlay](https://apis.io/overlays/ankr/ankr-validators-api-phrasing-overlay/)
+
 #### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
@@ -207,11 +219,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Ankr Authentication](https://apis.io/security/ankr/ankr-authentication/)
 - [Ankr Domain Security](https://apis.io/security/ankr/ankr-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Ankr Plans Pricing](https://apis.io/plans/ankr/ankr-plans-pricing/)
+- [Ankr Price Estimates](https://apis.io/plans/ankr/ankr-price-estimates/)
 
 #### Rate limits (1)
 
@@ -231,7 +244,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.ankr.com/)
 - [Documentation](https://www.ankr.com/docs/)
+- [Getting started](https://www.ankr.com/docs/rpc-service/getting-started/basics-premium/)
 - [Pricing](https://www.ankr.com/rpc/pricing/)
+- [Changelog](https://www.ankr.com/docs/Changelog)
 - [Blog](https://www.ankr.com/blog/)
 - [Terms of service](https://www.ankr.com/terms/)
 - [Privacy policy](https://www.ankr.com/privacy/)
